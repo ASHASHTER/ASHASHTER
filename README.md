@@ -1,10 +1,11 @@
+
 <div align="center">
 
-# Hi, I'm Your Name 👋
+# Hi, I'm ASHWATH M 👋
 
-### Full Stack Developer | AI/ML Explorer | Tech Enthusiast
+### Software Testing | Test Automation | Business Analyst
 
-Building scalable web applications and exploring modern technologies.
+Passionate about ensuring software quality, automating testing processes, and transforming business requirements into effective solutions.
 
 </div>
 
@@ -13,10 +14,11 @@ Building scalable web applications and exploring modern technologies.
 ## 🚀 About Me
 
 - 🎓 Computer Science Engineering Student
-- 💻 Full Stack Web Developer
-- 🤖 Exploring Artificial Intelligence
-- 🌱 Learning modern web technologies
-- 🤝 Open to collaboration and projects
+- 💻 Interested in Software Testing and Quality Assurance
+- 🤖 Exploring Test Automation and AI-driven Testing
+- 📊 Interested in Business Analysis and Requirement Gathering
+- 🌱 Continuously learning modern technologies and testing tools
+- 🤝 Open to collaboration, internships, and projects
 
 ---
 
@@ -40,9 +42,9 @@ Building scalable web applications and exploring modern technologies.
 
 | Project | Description | Technologies |
 |---|---|---|
-| Project 1 | Website Development | React, Next.js |
-| Project 2 | Admin Dashboard | Node.js, MongoDB |
-| Project 3 | Portfolio Website | HTML, CSS, JS |
+| Project 1 | Web Application Testing | Manual Testing, Test Cases |
+| Project 2 | Test Automation | JavaScript, Automation Tools |
+| Project 3 | Business Analysis & Requirements Documentation | Requirement Analysis, Documentation |
 
 ---
 
@@ -62,4 +64,5 @@ Building scalable web applications and exploring modern technologies.
 
 - LinkedIn: Your LinkedIn URL
 - Portfolio: Your Website
-- Email: Your Email
+- Email: ashwamani18@gmail.com
+
