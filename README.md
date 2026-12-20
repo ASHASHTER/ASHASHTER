@@ -5,7 +5,7 @@
 
 ### Software Testing | Test Automation | Business Analyst
 
-Passionate about ensuring software quality, automating testing processes, and transforming business requirements into effective solutions.
+Passionate about software quality, intelligent automation, and transforming business requirements into effective solutions.
 
 </div>
 
@@ -14,11 +14,12 @@ Passionate about ensuring software quality, automating testing processes, and tr
 ## 🚀 About Me
 
 - 🎓 Computer Science Engineering Student
-- 💻 Interested in Software Testing and Quality Assurance
-- 🤖 Exploring Test Automation and AI-driven Testing
+- 🧪 Interested in Software Testing and Quality Assurance
+- 🤖 Exploring Automation Testing and AI-driven Testing
 - 📊 Interested in Business Analysis and Requirement Gathering
-- 🌱 Continuously learning modern technologies and testing tools
-- 🤝 Open to collaboration, internships, and projects
+- 🔍 Focused on identifying bugs and improving software quality
+- 🌱 Continuously learning emerging technologies and industry practices
+- 🤝 Open to collaborations, internships and exciting opportunities
 
 ---
 
@@ -26,13 +27,16 @@ Passionate about ensuring software quality, automating testing processes, and tr
 
 <div align="center">
 
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![JMeter](https://img.shields.io/badge/JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Microsoft Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
 </div>
 
@@ -42,9 +46,11 @@ Passionate about ensuring software quality, automating testing processes, and tr
 
 | Project | Description | Technologies |
 |---|---|---|
-| Project 1 | Web Application Testing | Manual Testing, Test Cases |
-| Project 2 | Test Automation | JavaScript, Automation Tools |
-| Project 3 | Business Analysis & Requirements Documentation | Requirement Analysis, Documentation |
+| Project 1 | Web Application Testing and Bug Tracking | Manual Testing, Jira |
+| Project 2 | Automated Web Application Testing | Selenium, Java, Python |
+| Project 3 | API Testing and Validation | Postman, REST API |
+| Project 4 | Business Requirement Analysis | BRD, FRD, Use Cases |
+| Project 5 | Data Analysis and Reporting | SQL, Excel, Power BI |
 
 ---
 
@@ -57,6 +63,18 @@ Passionate about ensuring software quality, automating testing processes, and tr
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
 
 </div>
+
+---
+
+## 🎯 Areas of Interest
+
+- Software Quality Assurance (QA)
+- Manual and Automation Testing
+- Functional and Regression Testing
+- API and Performance Testing
+- Business Requirement Analysis
+- Agile and Scrum Methodologies
+- Test Planning and Defect Management
 
 ---
 
